@@ -73,6 +73,59 @@ Uma aplicação PWA de organização financeira pessoal, projetada com abordagem
 
 <sub>Projeto em evolução. O código-fonte não está público neste momento.</sub>
 
+### 🧾 Conciliador fiscal CSV
+
+<a href="https://github.com/Maciel-hub/conciliador-fiscal-csv"><img width="100%" src="https://raw.githubusercontent.com/Maciel-hub/conciliador-fiscal-csv/main/assets/banner.svg" alt="Conciliador fiscal CSV" /></a>
+
+Preenche CST e classificação de IBS/CBS na exportação do ERP a partir da planilha da contabilidade.
+
+- Preserva codificação, separador, aspas e demais colunas.
+- Recupera zeros à esquerda perdidos em planilhas.
+- Aponta produtos sem regra ou com regras conflitantes.
+
+<p>
+  <img src="https://img.shields.io/badge/Python-171321?style=flat-square&logo=python&logoColor=6EE7FF" alt="Python" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-171321?style=flat-square&logo=githubactions&logoColor=9B7BFF" alt="GitHub Actions" />
+</p>
+
+**Acessos:** [Ver código](https://github.com/Maciel-hub/conciliador-fiscal-csv) · [Como usar](https://github.com/Maciel-hub/conciliador-fiscal-csv#como-usar)
+
+### 🔎 Validador de total da NF-e
+
+<a href="https://github.com/Maciel-hub/validador-total-nfe"><img width="100%" src="https://raw.githubusercontent.com/Maciel-hub/validador-total-nfe/main/assets/banner.svg" alt="Validador de total da NF-e" /></a>
+
+Recalcula o total da nota pelo XML e mostra de onde vem a diferença de centavos.
+
+- Leitura do XML no próprio navegador, sem envio a servidores.
+- Cálculo em centavos inteiros, sem ponto flutuante.
+- Rateio de desconto que sempre fecha com o total.
+
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-171321?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-171321?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-171321?style=flat-square&logo=githubactions&logoColor=9B7BFF" alt="GitHub Actions" />
+</p>
+
+**Acessos:** [Ver código](https://github.com/Maciel-hub/validador-total-nfe) · [Como usar](https://github.com/Maciel-hub/validador-total-nfe#como-usar)
+
+### 📈 Fluxo de caixa em SQL
+
+<a href="https://github.com/Maciel-hub/fluxo-caixa-sql"><img width="100%" src="https://raw.githubusercontent.com/Maciel-hub/fluxo-caixa-sql/main/assets/banner.svg" alt="Fluxo de caixa em SQL" /></a>
+
+Consultas que mostram o saldo projetado, o previsto x realizado e os títulos vencidos.
+
+- Saldo diário com alerta de dia negativo.
+- Comparação mensal de receitas e despesas.
+- Baixas parciais e dias de atraso.
+
+<p>
+  <img src="https://img.shields.io/badge/SQL-171321?style=flat-square&logo=sqlite&logoColor=6EE7FF" alt="SQL" />
+  <img src="https://img.shields.io/badge/Python-171321?style=flat-square&logo=python&logoColor=9B7BFF" alt="Python" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-171321?style=flat-square&logo=githubactions&logoColor=9B7BFF" alt="GitHub Actions" />
+</p>
+
+**Acessos:** [Ver código](https://github.com/Maciel-hub/fluxo-caixa-sql) · [Como usar](https://github.com/Maciel-hub/fluxo-caixa-sql#como-usar)
+
 > Priorizo projetos que resolvam problemas reais e documento sua evolução com transparência: decisões, funcionalidades, aprendizados e próximos passos.
 
 ## <a id="stack"></a>Tecnologias & ferramentas
@@ -151,6 +204,8 @@ I spent two years as a Software Development Intern at **TOTVS**, working with th
 I'm strengthening my software development skills through practical projects. My interests include web applications, automation, data, APIs, and digital products.
 
 **Featured project — Porquinho Financeiro:** a mobile-first personal finance PWA for tracking transactions, bills, debts, and financial goals. It is an ongoing project; its source code is not public at this time.
+
+**Open-source projects:** [conciliador-fiscal-csv](https://github.com/Maciel-hub/conciliador-fiscal-csv) (tax codes for ERP exports, Python), [validador-total-nfe](https://github.com/Maciel-hub/validador-total-nfe) (e-invoice total checker, JavaScript) and [fluxo-caixa-sql](https://github.com/Maciel-hub/fluxo-caixa-sql) (cash flow queries, SQL).
 
 **Tools I've worked with:** SQL, PL/SQL, JavaScript, Git, Docker, Jenkins, Azure DevOps, REST APIs, Supabase, GitHub Actions, and Jira.
 

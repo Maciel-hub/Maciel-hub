@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<!-- Copyright (c) 2026 Guilherme Maciel | https://github.com/Maciel-hub -->
+<title id="title">Porquinho Financeiro</title><desc id="desc">Banner do projeto: ilustração de um celular com saldo, gastos e metas.</desc>
+<defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#08070d"/>
+      <stop offset="55%" stop-color="#171025"/>
+      <stop offset="100%" stop-color="#090810"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff3cac"/>
+      <stop offset="50%" stop-color="#bd5cff"/>
+      <stop offset="100%" stop-color="#6ee7ff"/>
+    </linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#bd5cff" stroke-opacity=".12" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+<rect width="1200" height="320" rx="18" fill="url(#bg)"/><rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+<path d="M0 292H420l30-30H620l30-30V0" fill="none" stroke="url(#neon)" stroke-width="2" opacity=".6"/><circle cx="450" cy="262" r="3" fill="#bd5cff" filter="url(#glow)"/>
+<g font-family="Consolas, 'Courier New', monospace">
+<text x="74" y="83" font-size="15" fill="#ff3cac" letter-spacing="5">PWA // FINANÇAS PESSOAIS</text>
+<text x="70" y="151" font-size="56" fill="#f5efff" font-weight="700" letter-spacing="1">PORQUINHO</text>
+<text x="74" y="198" font-size="29" fill="url(#neon)" font-weight="700" letter-spacing="6">FINANCEIRO</text>
+<text x="75" y="238" font-size="15" fill="#b9b0cb" letter-spacing="2">RECEITAS · DESPESAS · DÍVIDAS · METAS</text>
+<rect x="800" y="34" width="150" height="238" rx="20" fill="#0b0911" stroke="#bd5cff" stroke-width="2"/><rect x="850" y="44" width="50" height="6" rx="3" fill="#bd5cff" fill-opacity=".5"/><rect x="814" y="64" width="122" height="52" rx="8" fill="url(#neon)" fill-opacity=".28"/><text x="824" y="84" font-size="12" fill="#f5efff" >SALDO</text><rect x="824" y="95" width="70" height="9" rx="4" fill="#f5efff"/><rect x="818" y="158" width="15" height="26" rx="3" fill="#bd5cff" fill-opacity=".75"/><rect x="842" y="140" width="15" height="44" rx="3" fill="#bd5cff" fill-opacity=".75"/><rect x="866" y="166" width="15" height="18" rx="3" fill="#ff3cac" fill-opacity=".75"/><rect x="890" y="132" width="15" height="52" rx="3" fill="#6ee7ff" fill-opacity=".75"/><rect x="914" y="148" width="15" height="36" rx="3" fill="#bd5cff" fill-opacity=".75"/><rect x="816" y="204" width="118" height="9" rx="4" fill="#35294d"/><rect x="816" y="204" width="82" height="9" rx="4" fill="#6ee7ff"/><rect x="816" y="230" width="118" height="9" rx="4" fill="#35294d"/><rect x="816" y="230" width="56" height="9" rx="4" fill="#ff7cc7"/><path d="M950 84h34" stroke="#6ee7ff" stroke-width="1.5"/><circle cx="984" cy="84" r="3" fill="#6ee7ff"/><text x="1000" y="89" font-size="16" fill="#f5efff" >contas</text><path d="M950 158h34" stroke="#6ee7ff" stroke-width="1.5"/><circle cx="984" cy="158" r="3" fill="#6ee7ff"/><text x="1000" y="163" font-size="16" fill="#f5efff" >gastos</text><path d="M950 212h34" stroke="#6ee7ff" stroke-width="1.5"/><circle cx="984" cy="212" r="3" fill="#6ee7ff"/><text x="1000" y="217" font-size="16" fill="#f5efff" >metas</text>
+<text x="1130" y="298" font-size="13" fill="#b9b0cb" text-anchor="end" letter-spacing="1">por Guilherme Maciel · github.com/Maciel-hub</text>
+</g></svg>

@@ -55,6 +55,8 @@ Gosto de compreender o contexto de um problema, investigar sua causa e construir
 
 ### 🐷 Porquinho Financeiro
 
+<a href="projects/porquinho-financeiro.md"><img width="100%" src="assets/porquinho-banner.svg" alt="Porquinho Financeiro" /></a>
+
 Uma aplicação PWA de organização financeira pessoal, projetada com abordagem mobile-first para acompanhar receitas, despesas, contas, dívidas e metas.
 
 - Interface voltada para uso em dispositivos móveis.
@@ -136,12 +138,15 @@ Consultas que mostram o saldo projetado, o previsto x realizado e os títulos ve
 <br/>
 <img src="https://img.shields.io/badge/SQL-171321?style=flat-square&logo=postgresql&logoColor=9B7BFF" alt="SQL" />
 <img src="https://img.shields.io/badge/PL%2FSQL-171321?style=flat-square&logo=oracle&logoColor=FF4D9D" alt="PL/SQL" />
+<img src="https://img.shields.io/badge/SQLite-171321?style=flat-square&logo=sqlite&logoColor=6EE7FF" alt="SQLite" />
 
 <br/><br/>
 
 **Desenvolvimento & integração**
 <br/>
+<img src="https://img.shields.io/badge/Python-171321?style=flat-square&logo=python&logoColor=6EE7FF" alt="Python" />
 <img src="https://img.shields.io/badge/JavaScript-171321?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+<img src="https://img.shields.io/badge/HTML5-171321?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
 <img src="https://img.shields.io/badge/Git-171321?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
 <img src="https://img.shields.io/badge/REST%20APIs-171321?style=flat-square&logo=fastapi&logoColor=009688" alt="REST APIs" />
 
@@ -207,10 +212,12 @@ I'm strengthening my software development skills through practical projects. My 
 
 **Open-source projects:** [conciliador-fiscal-csv](https://github.com/Maciel-hub/conciliador-fiscal-csv) (tax codes for ERP exports, Python), [validador-total-nfe](https://github.com/Maciel-hub/validador-total-nfe) (e-invoice total checker, JavaScript) and [fluxo-caixa-sql](https://github.com/Maciel-hub/fluxo-caixa-sql) (cash flow queries, SQL).
 
-**Tools I've worked with:** SQL, PL/SQL, JavaScript, Git, Docker, Jenkins, Azure DevOps, REST APIs, Supabase, GitHub Actions, and Jira.
+**Tools I've worked with:** SQL, PL/SQL, SQLite, Python, JavaScript, Git, Docker, Jenkins, Azure DevOps, REST APIs, Supabase, GitHub Actions, and Jira.
 
 <div align="center">
 
 *Build with purpose. Learn continuously. Improve iteratively.*
+
+<sub>© 2026 Guilherme Maciel · <a href="https://github.com/Maciel-hub">github.com/Maciel-hub</a></sub>
 
 </div>

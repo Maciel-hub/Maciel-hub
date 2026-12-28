@@ -1,3 +1,5 @@
+<img width="100%" src="../assets/porquinho-banner.svg" alt="Porquinho Financeiro, por Guilherme Maciel" />
+
 # 🐷 Porquinho Financeiro
 ### Case study · Aplicação pessoal de finanças
 
@@ -85,5 +87,7 @@ A demonstração é hospedada separadamente do repositório público de portfól
 <div align="center">
 
 *Construído para resolver um problema real, com evolução contínua e transparência técnica.*
+
+<sub>© 2026 Guilherme Maciel · <a href="https://github.com/Maciel-hub">github.com/Maciel-hub</a></sub>
 
 </div>
